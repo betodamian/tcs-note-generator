@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "TCS Note Generator",
+  "version": "1.1",
+  "description" : "Adds an AI note generator to the bottom left of note pages that will generate a nice sounding note and homework for your student.",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://server.thecoderschool.com/notes/writeNote.php"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["window.html", "instructions_summary.txt", "instructions_homework.txt", "service-account.json"],
+      "matches": ["https://server.thecoderschool.com/*"]
+    }
+  ]
+}

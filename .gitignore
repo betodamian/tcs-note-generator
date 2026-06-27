@@ -1,0 +1,11 @@
+# Local Google Cloud credentials - never commit these
+service-account.json
+access_token.txt
+*.pem
+*.key
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
